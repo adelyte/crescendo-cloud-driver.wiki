@@ -1,1 +1,1 @@
-# IPSec Setup for Ubiquiti UniFi Security Gateway
+# IPSec Setup for the Ubiquiti UniFi Security Gateway
